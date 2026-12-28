@@ -1,0 +1,9 @@
+flask
+pycryptodome
+protobuf
+protobuf-decoder
+httpx
+requests
+urllib3
+yt-dlp[default]
+imageio-ffmpeg
